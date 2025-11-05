@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elite Men — Men's Shirt Collection</title>
+  <link rel="stylesheet" href="shirt.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo"><a href="ind.html" class="link">Elite<span>Men</span></a></div>
+    <nav>
+      <ul>
+        <li><a href="ind.html">Home</a></li>
+        <li><a href="#" class="active">Shirts</a></li>
+        <li><a href="pant.html">pants</a></li>
+        <li><a href="tshirt.html">T-Shirts</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Elite <span>Shirts</span> Collection</h1>
+      <p>From classic formals to bold casuals — redefine your look with our premium men’s shirts.</p>
+      <a href="#collection" class="btn">Explore Collection</a>
+    </div>
+  </section>
+
+  <section id="collection" class="category">
+    <h2>Formal Shirts</h2>
+    <div class="product-grid">
+      <div class="product">
+        <img  src="form1.jpg" alt="Black Formal Shirt">
+        <h3>Black Formal Shirt</h3>
+        <p class="price">₹1,199</p>
+        <a href="#" class="btn">View Details</a>
+      </div>
+
+      <div class="product">
+        <img src="whiteshirt.jpg" alt="White Shirt">
+        <h3>Classic White Shirt</h3>
+        <p class="price">₹999</p>
+        <a href="#" class="btn">View Details</a>
+      </div>
+
+      <div class="product">
+        <img src="blue.jpg" alt="Navy Blue Shirt">
+        <h3>Navy Blue Shirt</h3>
+        <p class="price">₹1,299</p>
+        <a href="#" class="btn">View Details</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="category alt-bg">
+    <h2>Casual Shirts</h2>
+    <div class="product-grid">
+      <div class="product">
+        <img src="denim.jpg" alt="Denim Shirt">
+        <h3>Blue Denim Shirt</h3>
+        <p class="price">₹1,199</p>
+        <a href="#" class="btn">Shop Now</a>
+      </div>
+
+      <div class="product">
+        <img src="check.webp" alt="Checked Shirt">
+        <h3>Checked Casual Shirt</h3>
+        <p class="price">₹1,099</p>
+        <a href="#" class="btn">Shop Now</a>
+      </div>
+
+      <div class="product">
+        <img src="olive.jpeg" alt="Olive Shirt">
+        <h3>Olive Green Linen Shirt</h3>
+        <p class="price">₹1,399</p>
+        <a href="#" class="btn">Shop Now</a>
+      </div>
+    </div>
+  </section>
+  <section class="category">
+    <h2>Premium Collection</h2>
+    <div class="product-grid">
+      <div class="product">
+        <img src="whitw2.webp" alt="Premium White Shirt">
+        <h3>Italian Fit White Shirt</h3>
+        <p class="price">₹1,899</p>
+        <a href="#" class="btn">Shop Now</a>
+      </div>
+
+      <div class="product">
+        <img  src="satin2.jpg" alt="Satin Shirt">
+        <h3>Luxury Satin Shirt</h3>
+        <p class="price">₹2,099</p>
+        <a href="#" class="btn">Shop Now</a>
+      </div>
+
+      <div class="product">
+        <img height="400px" width="500px" src="maroon.jpg" alt="Maroon Shirt">
+        <h3>Maroon Party Shirt</h3>
+        <p class="price">₹1,999</p>
+        <a href="#" class="btn">Shop Now</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Elite Men. Designed for the Modern Gentleman.</p>
+  </footer>
+  <script>
+ 
+const toggle = document.getElementById("darkModeToggle");
+
+const savedTheme = localStorage.getItem("theme");
+
+if (savedTheme === "dark") {
+  document.body.classList.add("dark-mode");
+  document.querySelectorAll('.navbar, .footer').forEach(el => el.classList.add('dark-mode'));
+  toggle.textContent = "☀️";
+}
+
+toggle.addEventListener("click", () => {
+  document.body.classList.toggle("dark-mode");
+  document.querySelectorAll('.navbar, .footer').forEach(el => el.classList.toggle('dark-mode'));
+
+  if (document.body.classList.contains("dark-mode")) {
+    localStorage.setItem("theme", "dark");
+    toggle.textContent = "☀️";
+  } else {
+    localStorage.setItem("theme", "light");
+    toggle.textContent = "🌙";
+  }
+});
+
+  </script>
+</body>
+</html>
